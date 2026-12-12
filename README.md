@@ -6,6 +6,10 @@ This project contains the four main files:
 3. **plot_script.py** : Plotting the results of the agent
 4. **requirements.txt** : You will need some Python packages, like turtle, TensorFlow and Keras before you can run the scripts, install these first
 
+## Project Report
+
+The full report is available here: [DQN_Snake_Report.pdf](./DQN_Snake_Report.pdf) (mini project under Dr. Muneendra Ojha, IIIT Allahabad).
+
 ## Having a close look at Agent
 
 1. The first games, the agent has no clue:
